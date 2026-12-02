@@ -1,0 +1,15 @@
+{
+  "NAME": "Custom Start Presets",
+  "URL": "https://github.com/belpyro/CustomStartPresets/releases/latest/download/CustomStartPresets.version",
+  "DOWNLOAD": "https://github.com/belpyro/CustomStartPresets/releases/latest",
+  "VERSION": {
+    "MAJOR": 1,
+    "MINOR": 0,
+    "PATCH": 3
+  },
+  "KSP_VERSION": {
+    "MAJOR": 1,
+    "MINOR": 12,
+    "PATCH": 5
+  }
+}

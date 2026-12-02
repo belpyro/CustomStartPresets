@@ -1,0 +1,24 @@
+{
+  "identifier": "CustomStartPresets",
+  "name": "Custom Start Presets",
+  "version": "1.0.3",
+  "author": "belpyro",
+  "license": "MIT",
+  "ksp_version": "1.12.5",
+  "abstract": "Named difficulty presets for the stock new-game dialog, including mod parameters.",
+  "description": "Named difficulty presets for the stock new-game dialog, including mod parameters. Tested with KSP 1.12.5.",
+  "tags": [
+    "plugin",
+    "convenience"
+  ],
+  "plugins": [
+    "CustomStartPresets.dll"
+  ],
+  "resources": [
+    "CustomStartPresets.version"
+  ],
+  "documents": [
+    "README.md",
+    "LICENSE"
+  ]
+}
